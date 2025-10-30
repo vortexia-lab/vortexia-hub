@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vortexia Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-primary': '#121421',
+              'brand-secondary': '#1E2034',
+              'brand-accent': '#FF4A57',
+              'brand-light': '#F0F0F0',
+              'brand-green': '#00F5D4',
+              'brand-purple': '#9B5DE5',
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            animation: {
+              'subtle-pulse': 'subtle-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'glow': 'glow 1.5s ease-in-out infinite alternate',
+              'slide-in-up': 'slide-in-up 0.5s ease-out forwards',
+              'fade-in': 'fade-in 0.5s ease-out forwards',
+              'float': 'float 3s ease-in-out infinite',
+            },
+            keyframes: {
+              'subtle-pulse': {
+                '0%, 100%': {
+                  boxShadow: '0 0 0 0 rgba(155, 93, 229, 0.7)',
+                },
+                '70%': {
+                  boxShadow: '0 0 0 10px rgba(155, 93, 229, 0)',
+                },
+              },
+              'glow': {
+                  'from': { textShadow: '0 0 5px #fff, 0 0 10px #fff, 0 0 15px #00F5D4, 0 0 20px #00F5D4' },
+                  'to': { textShadow: '0 0 10px #fff, 0 0 15px #fff, 0 0 20px #9B5DE5, 0 0 25px #9B5DE5' },
+              },
+              'slide-in-up': {
+                'from': { opacity: '0', transform: 'translateY(20px)' },
+                'to': { opacity: '1', transform: 'translateY(0)' },
+              },
+              'fade-in': {
+                'from': { opacity: '0' },
+                'to': { opacity: '1' },
+              },
+              'float': {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-8px)' },
+              }
+            },
+          },
+        },
+      }
+    </script>
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.4",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0"
+  }
+}
+</script>
+<style>
+  body {
+    background-color: #121421;
+    background-image: 
+      radial-gradient(circle at 25px 25px, rgba(255, 255, 255, 0.05) 2%, transparent 0%), 
+      radial-gradient(circle at 75px 75px, rgba(255, 255, 255, 0.05) 2%, transparent 0%);
+    background-size: 100px 100px;
+  }
+</style>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-brand-primary text-brand-light">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
